@@ -1,0 +1,3 @@
+Welcome to the prayforthis wiki!
+
+"prayforthis" project on GitHub is an open community that gathers and exchanges prayers for events, situations, or needs requiring spiritual support. Participants can add their prayers, express their support, and pray together with other users. The project is created to foster unity among people around spiritual solidarity and supporting each other in difficult times.
